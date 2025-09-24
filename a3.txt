@@ -1,2 +1,6 @@
 Hi(in commit 2)
+<<<<<<< HEAD
 Hello(in commit c4)
+=======
+Hello(in commit x1)
+>>>>>>> feature-1a
