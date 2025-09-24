@@ -1,6 +1,10 @@
 Hi(in commit 2)
 <<<<<<< HEAD
+<<<<<<< HEAD
 Hello(in commit c4)
 =======
 Hello(in commit a1)
 >>>>>>> feature-1
+=======
+Hello(in commit b1)
+>>>>>>> feature-2
